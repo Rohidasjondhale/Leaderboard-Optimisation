@@ -1,0 +1,29 @@
+<h2>Add Expense</h2>
+
+<h3 id="premiumMsg"></h3>
+
+<button id="leaderboardBtn">Show Leaderboard</button>
+
+<form onsubmit="addExpense(event)">
+
+<input type="number" id="amount" placeholder="Amount">
+
+<input type="text" id="description" placeholder="Description">
+
+<select id="category">
+<option>Food</option>
+<option>Movies</option>
+<option>Shopping</option>
+<option>Fuel</option>
+</select>
+
+<button>Add Expense</button>
+
+</form>
+
+<ul id="list"></ul>
+
+<h3>Leaderboard</h3>
+<ul id="leaderboard"></ul>
+
+<script src="js/dashboard.js"></script>
